@@ -4,10 +4,7 @@ A retro 8-bit side-scrolling beat-em-up built as a bachelor party gift for Austi
 
 ## How to run it
 
-This is a single self-contained HTML file — no build step, no server, no dependencies.
-
-- **Locally:** just double-click `index.html`, or open it in any browser.
-- **GitHub Pages:** push this repo, enable Pages (Settings → Pages → Deploy from branch → `main` / root), and it'll be live at `https://<username>.github.io/<repo>/`.
+▶️ Play it: https://caseyflinn.github.io/fight-to-the-altar/  ·  Repo: https://github.com/caseyflinn/fight-to-the-altar
 
 ## Controls
 
